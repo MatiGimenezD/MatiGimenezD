@@ -18,7 +18,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="5,000+ orders processed with SimpleBuy, 500+ appointments booked with Citax, ~200 club members on one system, NASA Space Apps 2026 global round nominee" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="5,000+ orders processed with SimpleBuy, 500+ appointments booked with Citax, 8.95 university average (91% of the degree), NASA Space Apps 2026 global round nominee" width="100%"></picture>
 </p>
 
 <p>
