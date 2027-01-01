@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**Developer and Systems Analyst** from Argentina, finishing my Information Systems Engineering degree at UNViMe. I build software that solves real problems for real businesses, and I run two of my own products in production. I'm also doing research on AI agents and data at my university, and my team **Citax+** was nominated for the global round of **NASA Space Apps 2026**.
+**Information Systems Engineer** (UNViMe, graduated Dec 2026, GPA 9.00/10) and **Systems Analyst** from Argentina. I build software that solves real problems for real businesses, and I run two of my own products in production. I'm also doing research on AI agents (LangGraph) and data at my university, and my team **Citax+** placed 4th provincially and was nominated for the global round of **NASA Space Apps 2026**.
 
 <p align="center">
   <a href="https://matigimenezd.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" width="220"></picture></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="5,000+ orders processed with SimpleBuy, 500+ appointments booked with Citax, 8.95 university average, all courses passed, NASA Space Apps 2026 global round nominee" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="5,000+ orders processed with SimpleBuy, 500+ appointments booked with Citax, 9.00 GPA in Information Systems Engineering (graduated Dec 2026), NASA Space Apps 2026 4th place provincial and global round nominee" width="100%"></picture>
 </p>
 
 <p>
